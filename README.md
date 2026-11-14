@@ -1,4 +1,4 @@
-<div align="center">
+ <div align="center">
 
 # Hi there, I'm Italo Nicacio
 
@@ -78,21 +78,8 @@ I started programming at the age of 16 with Microsoft Small Basic. Today I build
 # GitHub Analytics
 
 <p align="center">
-<img height="180" src="https://github-readme-stats-sigma-five.vercel.app/api?username=ItaloNicacioDev&show_icons=true&theme=tokyonight&hide_border=true&cache_seconds=86400"/>
-<img height="180" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=ItaloNicacioDev&layout=compact&langs_count=10&theme=tokyonight&hide_border=true&cache_seconds=86400"/>
-</p>
-
-<p align="center">
 <img height="180" src="https://github-readme-streak-stats-eight.vercel.app?user=ItaloNicacioDev&theme=tokyonight&hide_border=true"/>
 <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ItaloNicacioDev&theme=tokyonight"/>
-</p>
-
----
-
-# Contribution Graph
-
-<p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ItaloNicacioDev&theme=tokyo-night&hide_border=true"/>
 </p>
 
 ---
