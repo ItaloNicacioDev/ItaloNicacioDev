@@ -1,23 +1,23 @@
 # Italo Nicacio
 
-**Full Stack Developer | Backend Engineer**
+**Full Stack Developer | Frontend Developer**
 
-I'm a software developer focused on building desktop applications, web platforms, APIs and SaaS solutions. I value clean architecture, performance, maintainability and practical software design.
+I'm a Full Stack Developer focused on building modern web interfaces, desktop applications and scalable software solutions. I value clean architecture, user experience, performance and maintainability.
 
 ## What I'm Working On
 
-- Developing desktop and web applications.
-- Building SaaS products and backend services.
-- Designing scalable software architectures.
+- Developing modern web interfaces and desktop applications.
+- Building SaaS products and full-stack solutions.
+- Improving UI/UX and software architecture.
 - Creating and maintaining open-source projects.
 
 ## Tools & Technologies
 
 **Languages:** C#, Python, JavaScript, TypeScript
 
-**Backend:** .NET, Django, Node.js
-
 **Frontend:** React, HTML5, CSS3
+
+**Backend:** .NET, Django, Node.js
 
 **Databases:** PostgreSQL, MySQL, SQL Server
 
